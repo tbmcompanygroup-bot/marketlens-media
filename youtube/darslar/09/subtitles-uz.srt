@@ -1,0 +1,83 @@
+1
+00:00:01,000 --> 00:00:04,920
+Assalomu alaykum! Bu MarketLens bo‘yicha to‘qqizinchi dars.
+
+2
+00:00:05,040 --> 00:00:07,640
+Bugun Chrome uchun kengaytmani o‘rnatamiz.
+
+3
+00:00:09,460 --> 00:00:13,400
+Kengaytma tahlilni to‘g‘ridan-to‘g‘ri Uzum sahifalarida ko‘rsatadi.
+
+4
+00:00:13,440 --> 00:00:16,120
+Kabinetda «Chrome uchun kengaytma» bo‘limini oching
+
+5
+00:00:16,360 --> 00:00:19,480
+va «Chrome Web Store’dan o‘rnatish» tugmasini bosing.
+
+6
+00:00:21,160 --> 00:00:25,560
+Shu brauzerda kabinetni bir marta oching: kengaytma kirishni o‘zi oladi.
+
+7
+00:00:25,640 --> 00:00:29,880
+U Chrome, Yandex Brauzer, Edge va Operada ishlaydi.
+
+8
+00:00:31,400 --> 00:00:35,560
+Brauzer panelidagi MarketLens belgisini bossangiz, oyna ochiladi:
+
+9
+00:00:35,640 --> 00:00:39,400
+davrni tanlaysiz va kartochkalardagi sotuvlarni yoqasiz.
+
+10
+00:00:40,950 --> 00:00:44,200
+Endi uzum.uz’da istalgan mahsulotni oching.
+
+11
+00:00:44,280 --> 00:00:48,840
+O‘ngda MarketLens paneli: tushum, buyurtmalar, qoldiq,
+
+12
+00:00:48,960 --> 00:00:51,960
+boy berilgan tushum va kunlar bo‘yicha sotuvlar.
+
+13
+00:00:53,790 --> 00:00:59,000
+«Kategoriyalar» yorlig‘ida mahsulotning kategoriyadagi o‘rni va kundan-kunga o‘zgarishi.
+
+14
+00:01:00,420 --> 00:01:04,920
+Kategoriya sahifasida esa kategoriya tushumi va top sotuvchilar.
+
+15
+00:01:05,000 --> 00:01:10,040
+Har bir kartochkada binafsha belgi: necha dona va qancha summaga sotilgani.
+
+16
+00:01:11,620 --> 00:01:16,840
+Davrni panel tepasida almashtiring: 7, 30 yoki 90 kun.
+
+17
+00:01:18,280 --> 00:01:23,480
+Do‘kon sahifasida do‘kon tushumi, kategoriyalari va eng yaxshi mahsulotlari.
+
+18
+00:01:23,640 --> 00:01:26,200
+Panel xalaqit bersa, xochcha bilan yig‘ib qo‘ying.
+
+19
+00:01:27,720 --> 00:01:29,720
+To‘qqizinchi dars shu yerda tugadi.
+
+20
+00:01:29,800 --> 00:01:34,040
+Keyingi darsda jamoa, profil va tariflar haqida gaplashamiz.
+
+21
+00:01:34,080 --> 00:01:35,560
+Kanalga obuna bo‘ling!

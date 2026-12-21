@@ -1,0 +1,63 @@
+1
+00:00:01,000 --> 00:00:05,400
+Assalomu alaykum! Bu MarketLens bo‘yicha o‘ninchi, oxirgi dars.
+
+2
+00:00:05,480 --> 00:00:09,670
+Bugun jamoa, profil, tariflar va yordam haqida gaplashamiz.
+
+3
+00:00:11,000 --> 00:00:14,520
+«Jamoa» bo‘limida bitta tarif bilan bir nechta xodim ishlaydi,
+
+4
+00:00:14,600 --> 00:00:16,920
+har kim o‘z Telegrami orqali kiradi.
+
+5
+00:00:16,950 --> 00:00:21,000
+«Xodimni taklif qilish» tugmasini bosing va havolani xodimga yuboring.
+
+6
+00:00:22,050 --> 00:00:27,480
+«Profil»da akkauntingiz, tarif muddati, qancha kun qolgani va tariflar tarixi.
+
+7
+00:00:27,530 --> 00:00:31,000
+«Tarifni uzaytirish» tugmasi tariflar sahifasini ochadi.
+
+8
+00:00:31,630 --> 00:00:35,480
+«Tariflar» sahifasida mos tarifni tanlang va onlayn to‘lang.
+
+9
+00:00:35,600 --> 00:00:38,200
+Promokodingiz bo‘lsa, shu yerda kiriting.
+
+10
+00:00:38,750 --> 00:00:41,720
+Savol bo‘lsa, «Qo‘llab-quvvatlash» bo‘limida chatga yozing
+
+11
+00:00:41,880 --> 00:00:44,120
+yoki «Bizga yozing» tugmasini bosing.
+
+12
+00:00:44,160 --> 00:00:45,800
+Javob shu yerga keladi.
+
+13
+00:00:46,450 --> 00:00:49,080
+«Hamkorlarga» bo‘limida shaxsiy havolangiz bor.
+
+14
+00:00:49,120 --> 00:00:54,000
+U orqali kelgan sotuvchilarning har bir to‘lovidan 20% mukofot olasiz.
+
+15
+00:00:54,600 --> 00:00:58,630
+Mana, MarketLens darslari tugadi. Barcha darslar pleylistda.
+
+16
+00:00:58,650 --> 00:01:02,760
+Savollaringizni izohlarda qoldiring va kanalga obuna bo‘ling. Omad!
