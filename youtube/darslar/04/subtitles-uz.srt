@@ -1,0 +1,168 @@
+1
+00:00:01,000 --> 00:00:04,760
+Assalomu alaykum! Bu MarketLens bo‘yicha to‘rtinchi dars.
+
+2
+00:00:04,880 --> 00:00:07,160
+Bugun mahsulot tanlashni ko‘rib chiqamiz:
+
+3
+00:00:07,200 --> 00:00:13,400
+Uzumda allaqachon yaxshi sotilayotgan tovarlarni qanday topish va ularni batafsil o‘rganish.
+
+4
+00:00:14,120 --> 00:00:17,080
+Chap menyuda «Mahsulot tanlash» bo‘limini oching.
+
+5
+00:00:17,120 --> 00:00:20,280
+Bu sahifa Uzumdagi butun katalogni filtrlaydi.
+
+6
+00:00:20,400 --> 00:00:23,560
+Pastdagi jadvalda mahsulotlar tushum bo‘yicha saralangan.
+
+7
+00:00:24,600 --> 00:00:26,120
+Yuqorida filtrlar.
+
+8
+00:00:26,200 --> 00:00:30,120
+Mahsulot nomi, kategoriya yoki do‘kon bo‘yicha qidirish mumkin.
+
+9
+00:00:30,200 --> 00:00:35,000
+Masalan, kategoriya maydoniga «smartfon» deb yozing va ro‘yxatdan tanlang.
+
+10
+00:00:35,480 --> 00:00:39,320
+Keyin narx oralig‘ini kiriting, masalan, 5 million so‘mgacha.
+
+11
+00:00:39,520 --> 00:00:44,120
+Minimal tushum va minimal buyurtmalar soni zaif mahsulotlarni olib tashlaydi.
+
+12
+00:00:44,240 --> 00:00:46,600
+Biz kamida 50 ta buyurtmani qo‘ydik.
+
+13
+00:00:47,390 --> 00:00:52,200
+«Saralash» va «Tartib» natijalar qaysi ko‘rsatkich bo‘yicha chiqishini belgilaydi.
+
+14
+00:00:52,230 --> 00:00:56,600
+«Faqat mavjudlari» belgisi hozir sotuvda bor mahsulotlarni qoldiradi.
+
+15
+00:00:57,300 --> 00:00:58,840
+«Qo‘llash» tugmasini bosing.
+
+16
+00:00:58,920 --> 00:01:02,440
+Endi jadvalda faqat shartlarga mos mahsulotlar qoldi.
+
+17
+00:01:02,470 --> 00:01:05,200
+«Tozalash» esa barcha filtrlarni o‘chiradi.
+
+18
+00:01:05,800 --> 00:01:08,280
+Filtrlar sahifa havolasida saqlanadi.
+
+19
+00:01:08,320 --> 00:01:12,500
+Havolani hamkasbingizga yuborsangiz, u xuddi shu ro‘yxatni ko‘radi.
+
+20
+00:01:13,150 --> 00:01:19,160
+Jadvalda har bir mahsulotning narxi, tushumi, buyurtmalari, qoldig‘i va o‘sishi bor.
+
+21
+00:01:19,210 --> 00:01:25,000
+«Boy berilgan tushum» ustuni mahsulot tugab qolgan kunlarda qancha savdo yo‘qotilganini ko‘rsatadi.
+
+22
+00:01:25,640 --> 00:01:28,760
+Mahsulot ustiga bossangiz, uning kartochkasi ochiladi.
+
+23
+00:01:28,800 --> 00:01:33,600
+Kartochkani yuqoridagi qidiruv qatoriga Uzum havolasini qo‘yib ham ochish mumkin.
+
+24
+00:01:34,280 --> 00:01:40,840
+Yuqorida mahsulot nomi, kategoriyasi, sotuvchisi, reytingi va Uzumga qo‘shilgan sanasi.
+
+25
+00:01:40,870 --> 00:01:44,700
+«Uzumda ochish» tugmasi mahsulotni Uzumning o‘zida ochadi.
+
+26
+00:01:45,320 --> 00:01:50,840
+Pastda asosiy ko‘rsatkichlar: narx, tanlangan davrdagi tushum va uning o‘sishi,
+
+27
+00:01:50,920 --> 00:01:55,400
+buyurtmalar, qoldiq va davr ichida necha kun sotuvda bo‘lgani.
+
+28
+00:01:55,960 --> 00:01:59,400
+Bu mahsulot 30 kundan 26 kun sotuvda bo‘lgan.
+
+29
+00:01:59,480 --> 00:02:04,600
+Boy berilgan tushum esa tovar tugamaganida taxminan yana qancha sotilishi mumkin edi.
+
+30
+00:02:05,290 --> 00:02:11,080
+Keyingi bloklarda kunlar bo‘yicha grafiklar: buyurtmalar, tushum, narx va qoldiq.
+
+31
+00:02:11,120 --> 00:02:15,500
+Narx o‘zgarganda sotuvlar qanday o‘zgarganini shu yerda solishtirasiz.
+
+32
+00:02:16,120 --> 00:02:18,200
+Eng pastda variantlar jadvali:
+
+33
+00:02:18,280 --> 00:02:24,500
+har bir variantning narxi, chegirmasi, qoldig‘i, ombori, sotilgani va tushumi.
+
+34
+00:02:25,160 --> 00:02:29,400
+Yuqoridagi tugmalar: «Kuzatish» mahsulotni kuzatuv ro‘yxatiga qo‘shadi,
+
+35
+00:02:29,430 --> 00:02:32,760
+«Kartochkaning AI-tahlili» kartochkani tekshiradi,
+
+36
+00:02:32,810 --> 00:02:37,400
+«Kalit so‘zlar» va «Unit-iqtisodiyot» esa shu mahsulot bo‘yicha hisobni ochadi.
+
+37
+00:02:37,440 --> 00:02:39,880
+Bular haqida keyingi darslarda gaplashamiz.
+
+38
+00:02:40,440 --> 00:02:46,440
+Maslahat: o‘sishi yuqori va boy berilgan tushumi katta mahsulotlarga e’tibor bering.
+
+39
+00:02:46,520 --> 00:02:51,200
+Bunday tovarga talab bor, sotuvchilar esa uni yetarlicha olib kelolmayapti.
+
+40
+00:02:52,120 --> 00:02:54,120
+To‘rtinchi dars shu yerda tugadi.
+
+41
+00:02:54,200 --> 00:02:58,920
+Keyingi darsda sotuvchilarni va o‘z do‘koningizni tahlil qilishni ko‘rib chiqamiz.
+
+42
+00:02:58,960 --> 00:03:00,280
+Kanalga obuna bo‘ling!
+
