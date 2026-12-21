@@ -1,0 +1,192 @@
+1
+00:00:01,000 --> 00:00:04,680
+Assalomu alaykum! Bu MarketLens bo‘yicha uchinchi dars.
+
+2
+00:00:04,760 --> 00:00:07,640
+Bugun kategoriyalar va nishalarni ko‘rib chiqamiz:
+
+3
+00:00:07,720 --> 00:00:11,400
+bozorning qayerida pul bor va qaysi nishaga kirish osonroq.
+
+4
+00:00:12,920 --> 00:00:15,560
+Chap menyuda «Kategoriyalar» bo‘limini oching.
+
+5
+00:00:15,640 --> 00:00:18,600
+Bu yerda Uzum Marketning asosiy kategoriyalari:
+
+6
+00:00:18,640 --> 00:00:22,400
+tushum, buyurtmalar, mahsulotlar va sotuvchilar soni.
+
+7
+00:00:23,300 --> 00:00:25,960
+«Bir mahsulotga tushum» ustuniga e’tibor bering.
+
+8
+00:00:26,040 --> 00:00:29,400
+U bitta mahsulot o‘rtacha qancha sotishini ko‘rsatadi.
+
+9
+00:00:29,480 --> 00:00:33,600
+Raqam qancha katta bo‘lsa, yangi mahsulot uchun imkoniyat shuncha ko‘p.
+
+10
+00:00:34,430 --> 00:00:38,040
+«Top-3» — eng yirik uchta do‘konning tushumdagi ulushi.
+
+11
+00:00:38,120 --> 00:00:41,000
+U qancha past bo‘lsa, bozor shuncha ochiq.
+
+12
+00:00:41,030 --> 00:00:44,200
+«O‘sish» esa tushumni oldingi davr bilan solishtiradi.
+
+13
+00:00:44,970 --> 00:00:48,600
+Ustun nomini bossangiz, jadval shu ustun bo‘yicha saralanadi.
+
+14
+00:00:48,640 --> 00:00:52,120
+Kategoriya nomini bossangiz, uning ichki kategoriyalari ochiladi.
+
+15
+00:00:52,200 --> 00:00:53,900
+Masalan, Elektronika.
+
+16
+00:00:54,520 --> 00:01:00,120
+Kategoriya sahifasida yuqorida asosiy ko‘rsatkichlar, pastda ichki kategoriyalar jadvali.
+
+17
+00:01:00,160 --> 00:01:04,360
+Shu tarzda yakuniy kategoriyagacha tushasiz, biz uni nisha deymiz.
+
+18
+00:01:04,440 --> 00:01:06,100
+Masalan, smartfonlar.
+
+19
+00:01:06,680 --> 00:01:09,000
+Nisha sahifasida hammasi bir joyda.
+
+20
+00:01:09,080 --> 00:01:13,000
+Avval asosiy ko‘rsatkichlar va kunlar bo‘yicha tushum grafigi.
+
+21
+00:01:13,640 --> 00:01:19,000
+Keyin nishadagi mahsulotlar: narxi, tushumi, buyurtmalari va o‘sishi bilan.
+
+22
+00:01:19,550 --> 00:01:23,000
+Pastroqda shu nishadagi sotuvchilar va ularning ulushi.
+
+23
+00:01:23,080 --> 00:01:24,920
+Eng pastda narx segmentlari:
+
+24
+00:01:24,960 --> 00:01:28,200
+qaysi narx oralig‘ida eng ko‘p pul aylanayotgani.
+
+25
+00:01:28,760 --> 00:01:33,750
+Yuqoridagi tugmalar shu nisha bo‘yicha kalit so‘zlarni va unit-iqtisodiyotni ochadi.
+
+26
+00:01:33,770 --> 00:01:36,100
+Ular haqida alohida darslar bo‘ladi.
+
+27
+00:01:36,800 --> 00:01:38,280
+Endi «Nishalar» bo‘limi.
+
+28
+00:01:38,360 --> 00:01:41,560
+Bu yerda barcha yakuniy kategoriyalar bitta jadvalda.
+
+29
+00:01:41,680 --> 00:01:45,320
+Top-3 ulushi 40 foizdan past bo‘lsa, raqobat past.
+
+30
+00:01:45,400 --> 00:01:49,800
+70 foizdan yuqori bo‘lsa, bozorni bir necha yirik do‘kon egallagan.
+
+31
+00:01:50,410 --> 00:01:52,200
+Yuqorida tayyor strategiyalar.
+
+32
+00:01:52,280 --> 00:01:53,830
+Masalan, «O‘sayotganlar»:
+
+33
+00:01:53,850 --> 00:01:58,680
+tushumi oldingi davrga nisbatan 20 foiz va undan ko‘proq o‘sgan nishalar.
+
+34
+00:01:58,760 --> 00:02:02,000
+Strategiyani bosing, jadval darhol filtrlanadi.
+
+35
+00:02:02,570 --> 00:02:06,520
+Har bir strategiya ostida «Qanday o‘qish kerak» degan qisqa izoh bor.
+
+36
+00:02:06,600 --> 00:02:09,200
+U natijani qanday tekshirishni aytadi.
+
+37
+00:02:09,700 --> 00:02:13,640
+«Nishalar xaritasi» tugmasini bossangiz, nishalar grafikda ko‘rinadi.
+
+38
+00:02:13,680 --> 00:02:17,400
+O‘ngga qarab o‘sish, yuqoriga qarab Top-3 ulushi oshadi,
+
+39
+00:02:17,440 --> 00:02:19,240
+nuqta kattaligi esa tushum.
+
+40
+00:02:19,280 --> 00:02:23,640
+O‘ng pastdagi katta nuqtalar o‘sayotgan va raqobati pastroq nishalar.
+
+41
+00:02:23,680 --> 00:02:26,500
+Nuqtani bossangiz, nisha sahifasi ochiladi.
+
+42
+00:02:27,200 --> 00:02:30,040
+Maslahat: nishani bitta raqamga qarab tanlamang.
+
+43
+00:02:30,120 --> 00:02:33,800
+O‘sish, Top-3 va bir mahsulotga tushumni birga ko‘ring,
+
+44
+00:02:33,920 --> 00:02:37,200
+keyin nisha sahifasida raqobatchilarni tekshiring.
+
+45
+00:02:37,640 --> 00:02:39,480
+Uchinchi dars shu yerda tugadi.
+
+46
+00:02:39,560 --> 00:02:42,520
+Keyingi darsda mahsulot tanlashni ko‘rib chiqamiz:
+
+47
+00:02:42,560 --> 00:02:46,200
+qaysi tovar yaxshi sotilayotganini qanday topish mumkin.
+
+48
+00:02:46,310 --> 00:02:47,720
+Kanalga obuna bo‘ling!
+
