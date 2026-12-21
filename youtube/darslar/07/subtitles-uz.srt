@@ -1,0 +1,115 @@
+1
+00:00:01,000 --> 00:00:04,840
+Assalomu alaykum! Bu MarketLens bo‘yicha yettinchi dars.
+
+2
+00:00:04,920 --> 00:00:10,840
+Bugun kalit so‘zlar va AI-tahlil: kartochkani xaridorlar qidiradigan so‘zlar bilan to‘ldirish
+
+3
+00:00:10,920 --> 00:00:13,600
+va neyrotarmoqdan aniq maslahat olish.
+
+4
+00:00:15,070 --> 00:00:17,800
+Chap menyuda «Kalit so‘zlar» bo‘limini oching.
+
+5
+00:00:17,880 --> 00:00:23,080
+Mahsulotingiz havolasini yoki raqamini yozing va «Tanlash» tugmasini bosing.
+
+6
+00:00:23,160 --> 00:00:26,360
+Hali kartochka bo‘lmasa, pastda kategoriyani tanlang.
+
+7
+00:00:27,850 --> 00:00:31,480
+Yuqorida nomingizda nechta asosiy kalit so‘z borligi.
+
+8
+00:00:31,560 --> 00:00:36,280
+Qizil so‘zlar nomda yo‘q, lekin yetakchilarga tushumning katta qismini keltiradi.
+
+9
+00:00:36,320 --> 00:00:39,560
+Tovaringizga moslarini «Nusxalash» tugmasi bilan oling.
+
+10
+00:00:41,000 --> 00:00:45,080
+Jadvalda har bir kalit so‘z: yetakchilar tushumidagi ulushi,
+
+11
+00:00:45,160 --> 00:00:50,440
+shu so‘z bor yetakchilar soni va qidiruvdagi tovarlar soni, ya’ni raqobat.
+
+12
+00:00:51,780 --> 00:00:55,640
+«Sizning o‘rningiz» qidiruvda kartochkangiz nechanchi ekanini,
+
+13
+00:00:55,680 --> 00:00:59,960
+«Nomda» va «Tavsifda» esa so‘z bor yoki yo‘qligini ko‘rsatadi.
+
+14
+00:00:59,990 --> 00:01:02,840
+«Kuzatish» tugmasi so‘zni kuzatuvga qo‘shadi.
+
+15
+00:01:04,310 --> 00:01:10,200
+Endi AI-tahlil. Mahsulot sahifasida «Kartochkaning AI-tahlili» tugmasini bosing.
+
+16
+00:01:10,240 --> 00:01:14,520
+Neyrotarmoq kartochkani kategoriyaning beshta yetakchisi bilan solishtiradi,
+
+17
+00:01:14,600 --> 00:01:17,000
+bu odatda bir daqiqagacha vaqt oladi.
+
+18
+00:01:18,280 --> 00:01:21,560
+Natijada kartochkaga yuz balldan umumiy baho,
+
+19
+00:01:21,640 --> 00:01:27,080
+hamda foto, nom, tavsif, narx va sharhlar bo‘yicha alohida baholar.
+
+20
+00:01:28,460 --> 00:01:31,480
+«Asosiy qadamlar» muhimlik tartibida beshta ish.
+
+21
+00:01:31,560 --> 00:01:37,320
+Har bir bo‘limda nima yaxshi, nima sotuvga xalaqit beradi va nima qilish kerakligi yozilgan.
+
+22
+00:01:38,600 --> 00:01:42,600
+Pastda rus va o‘zbek tillarida tayyor nom va tavsif.
+
+23
+00:01:42,680 --> 00:01:45,000
+Ularni «Nusxalash» tugmasi bilan oling,
+
+24
+00:01:45,080 --> 00:01:47,640
+kvadrat qavsdagi joylarni o‘zingiz to‘ldiring.
+
+25
+00:01:48,980 --> 00:01:51,960
+Oxirida qaysi yetakchilar bilan solishtirilgani.
+
+26
+00:01:52,040 --> 00:01:56,520
+Barcha tahlillaringiz chap menyudagi «AI-tahlillar» bo‘limida saqlanadi.
+
+27
+00:01:57,880 --> 00:01:59,720
+Yettinchi dars shu yerda tugadi.
+
+28
+00:01:59,800 --> 00:02:03,320
+Keyingi darsda kuzatuv va Telegram xabarlarini sozlaymiz.
+
+29
+00:02:03,430 --> 00:02:04,920
+Kanalga obuna bo‘ling!
