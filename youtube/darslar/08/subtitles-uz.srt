@@ -1,0 +1,91 @@
+1
+00:00:01,000 --> 00:00:05,080
+Assalomu alaykum! Bu MarketLens bo‘yicha sakkizinchi dars.
+
+2
+00:00:05,200 --> 00:00:09,480
+Bugun kuzatuvni sozlaymiz: raqobatchilar va kerakli mahsulotlardagi
+
+3
+00:00:09,500 --> 00:00:12,280
+o‘zgarishlar haqida Telegramda xabar olasiz.
+
+4
+00:00:13,940 --> 00:00:16,440
+Chap menyuda «Kuzatuv» bo‘limini oching.
+
+5
+00:00:16,520 --> 00:00:22,040
+Yuqorida ertalabki hisobot: har kuni ertalab bot kechagi kun natijalarini yuboradi.
+
+6
+00:00:22,120 --> 00:00:26,120
+Hisobot kelishi uchun botni oching va «Start» tugmasini bosing.
+
+7
+00:00:27,770 --> 00:00:30,200
+Keyingi blok raqobatchilar do‘konlari.
+
+8
+00:00:30,280 --> 00:00:33,800
+Do‘kon havolasini yoki uning istalgan mahsuloti havolasini qo‘ying
+
+9
+00:00:33,880 --> 00:00:36,360
+va «Qo‘shish» tugmasini bosing.
+
+10
+00:00:36,400 --> 00:00:40,760
+Sotuvchi sahifasidagi «Raqobatchini kuzatish» tugmasi ham shu ishni qiladi.
+
+11
+00:00:42,100 --> 00:00:47,400
+Raqobatchida mahsulot tugasa, yana sotuvga chiqsa, yangi mahsulotlar paydo bo‘lsa
+
+12
+00:00:47,480 --> 00:00:51,240
+yoki narx sezilarli o‘zgarsa, bot darhol yozadi.
+
+13
+00:00:52,940 --> 00:00:56,920
+Pastda mahsulotlar. Mahsulot havolasini yoki raqamini qo‘ying,
+
+14
+00:00:57,000 --> 00:01:00,440
+yoki mahsulot sahifasida «Kuzatish» tugmasini bosing.
+
+15
+00:01:01,800 --> 00:01:08,600
+Jadvalda har bir kuzatilayotgan mahsulotning narxi, tushumi, buyurtmalari, qoldig‘i va o‘sishi.
+
+16
+00:01:08,650 --> 00:01:11,480
+Keraksizini «Olib tashlash» tugmasi bilan o‘chiring.
+
+17
+00:01:12,900 --> 00:01:18,520
+Ertalabki hisobot shunday ko‘rinadi: do‘koningiz tushumi va eng ko‘p sotilgan mahsulotlar,
+
+18
+00:01:18,600 --> 00:01:23,000
+raqobatchilarning kechagi tushumi va kuzatilayotgan mahsulotlar savdosi.
+
+19
+00:01:24,330 --> 00:01:27,800
+Hisobotni o‘chirish uchun botga «/digest» buyrug‘ini yuboring
+
+20
+00:01:27,960 --> 00:01:31,000
+yoki kuzatuv sahifasidagi belgini olib tashlang.
+
+21
+00:01:32,360 --> 00:01:34,360
+Sakkizinchi dars shu yerda tugadi.
+
+22
+00:01:34,440 --> 00:01:37,480
+Keyingi darsda Chrome uchun kengaytmani o‘rnatamiz.
+
+23
+00:01:37,560 --> 00:01:38,760
+Kanalga obuna bo‘ling!
